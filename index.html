@@ -308,6 +308,9 @@
 
   /* ---------- Cek status ---------- */
   .status-sec{background:var(--dark);color:var(--on-dark)}
+  .status-top{padding:44px 0 48px;border-bottom:1px solid var(--line)}
+  .status-top .sec-head{margin-bottom:20px}
+  @media (max-width:640px){.status-top{padding:36px 0 40px}}
   .status-sec .sec-head p{color:var(--on-dark-2)}
   .status-box{background:var(--dark-2);border:1px solid #3a331c;border-radius:22px;padding:26px;max-width:720px}
   .status-form{display:flex;gap:10px;flex-wrap:wrap}
@@ -501,6 +504,24 @@
       <a class="btn" href="https://wa.me/6282171711212?text=Halo%20RV%20Store%2C%20saya%20mau%20pakai%20promo%20Beli%206%20Gratis%201." target="_blank" rel="noopener">Klaim via WA</a>
     </div>
   </div>
+
+  <!-- CEK STATUS — dipindah ke atas halaman awal, tepat di bawah promo -->
+  <section id="cek-status" class="status-sec status-top" data-page="beranda">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Cek Status Order</h2>
+        <p>Sudah punya Kode Order di invoice? Cek langsung di sini — masukkan kodenya (contoh: RV-054) untuk melihat status pengerjaan dan pembayaran, tanpa perlu scroll jauh ke bawah.</p>
+      </div>
+      <div class="status-box">
+        <form class="status-form" id="statusForm">
+          <input type="text" id="kodeInput" placeholder="Masukkan Kode Order, misal RV-054" autocomplete="off" spellcheck="false" aria-label="Kode Order" />
+          <button type="submit" class="btn btn-gold">Cek Status</button>
+        </form>
+        <div class="status-result" id="statusResult" role="status" aria-live="polite"></div>
+        <p class="status-note">Data status terakhir diperbarui 21 November 2026. Untuk status paling baru, tanya langsung via WhatsApp.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- KATALOG -->
   <section id="katalog" data-page="beranda">
@@ -1662,26 +1683,8 @@
       <div class="steps">
         <div class="step"><div class="num">1</div><h3>Chat WhatsApp</h3><p>Ceritakan kebutuhanmu: produk, jumlah, ukuran, dan desain (kalau sudah ada). Belum ada desain? Kami bantu.</p></div>
         <div class="step"><div class="num">2</div><h3>Konsultasi & invoice</h3><p>Kami bantu pilih bahan dan hitung totalnya, lalu kamu menerima invoice resmi dengan Kode Order (misal: RV-051).</p></div>
-        <div class="step"><div class="num">3</div><h3>DP & produksi</h3><p>Setelah DP masuk, ordermu masuk antrean produksi. Pantau progresnya kapan saja pakai Kode Order di bawah.</p></div>
+        <div class="step"><div class="num">3</div><h3>DP & produksi</h3><p>Setelah DP masuk, ordermu masuk antrean produksi. Pantau progresnya kapan saja pakai Kode Order lewat fitur Cek Status Order di bagian atas halaman ini.</p></div>
         <div class="step"><div class="num">4</div><h3>Selesai & pelunasan</h3><p>Order selesai, kamu lunasi sisanya lalu ambil di toko atau kami kirim. Selesai — tinggal dipakai!</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CEK STATUS -->
-  <section id="cek-status" class="status-sec" data-page="beranda">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Cek Status Order</h2>
-        <p>Masukkan Kode Order yang ada di invoice kamu (contoh: RV-054) untuk melihat status pengerjaan dan pembayaran.</p>
-      </div>
-      <div class="status-box">
-        <form class="status-form" id="statusForm">
-          <input type="text" id="kodeInput" placeholder="Masukkan Kode Order, misal RV-054" autocomplete="off" spellcheck="false" aria-label="Kode Order" />
-          <button type="submit" class="btn btn-gold">Cek Status</button>
-        </form>
-        <div class="status-result" id="statusResult" role="status" aria-live="polite"></div>
-        <p class="status-note">Data status terakhir diperbarui 21 November 2026. Untuk status paling baru, tanya langsung via WhatsApp.</p>
       </div>
     </div>
   </section>
