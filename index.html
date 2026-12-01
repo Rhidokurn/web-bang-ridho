@@ -518,7 +518,7 @@
           <button type="submit" class="btn btn-gold">Cek Status</button>
         </form>
         <div class="status-result" id="statusResult" role="status" aria-live="polite"></div>
-        <p class="status-note">Data status terakhir diperbarui 30 November 2026. Untuk status paling baru, tanya langsung via WhatsApp.</p>
+        <p class="status-note">Data status terakhir diperbarui 1 Desember 2026. Untuk status paling baru, tanya langsung via WhatsApp.</p>
       </div>
     </div>
   </section>
@@ -1818,7 +1818,7 @@
 </a>
 
 <script>
-  // Data status order — snapshot 30 November 2026 dari laporan RV Store.
+  // Data status order — snapshot 1 Desember 2026 dari laporan RV Store.
   var ORDERS = {
     "RV-051": { cust: "PT WEI ROHUL", item: "Kaos polo custom DTF — 41 pcs (9 lengan panjang, 32 lengan pendek)", status: "DONE", bayar: "Lunas", step: 3, extra: "Selesai dan sudah diambil customer pada 28 November 2026" },
     "RV-052": { cust: "ANGKRINGAN GEN Z", item: "Apron sablon — 7 pcs (2 hitam, 5 coklat)", status: "DONE", bayar: "Lunas", step: 3, extra: "Selesai dan sudah diambil customer pada 27 November 2026" },
@@ -1826,9 +1826,9 @@
     "RV-054": { cust: "Quest", item: "Kaos sablon hitam ukuran M — 1 pcs", status: "DONE", bayar: "Lunas", step: 3, extra: "Selesai dan sudah diambil customer pada 21 November 2026" },
     "RV-055": { cust: "MKKS SMA", item: "Kaos polo custom royal blue — 34 pcs (13 lengan panjang, 21 lengan pendek)", status: "DONE", bayar: "Lunas", step: 3, extra: "Selesai dan sudah diambil customer pada 25 November 2026" },
     "RV-056": { cust: "SMANSA KUALA CENAKU", item: "Jersey atasan — 8 pcs", status: "DONE", bayar: "Lunas", step: 3, extra: "Selesai dan sudah lunas" },
-    "RV-057": { cust: "Edo (1M Pizza)", item: "X Banner 60x160 — 1 pcs", status: "ON PROCESS", bayar: "Lunas", step: 2, extra: "Sudah lunas, menunggu diambil customer" },
+    "RV-057": { cust: "Edo (1M Pizza)", item: "X Banner 60x160 — 1 pcs", status: "DONE", bayar: "Lunas", step: 3, extra: "Selesai dan sudah diambil customer pada 1 Desember 2026" },
     "RV-058": { cust: "Edo (1M Pizza)", item: "Sticker Essen 7x4 cm — 300 pcs", status: "ON PROCESS", bayar: "Lunas", step: 2, extra: "Sudah lunas, menunggu diambil customer" },
-    "RV-059": { cust: "Sutris", item: "Spanduk Ayam Geprek Umi Azka 3x0.75 m — 2 lembar", status: "ON PROCESS", bayar: "Lunas", step: 2, extra: "Sudah lunas via DANA 28 November 2026" },
+    "RV-059": { cust: "Sutris", item: "Spanduk Ayam Geprek Umi Azka 3x0.75 m — 2 lembar", status: "DONE", bayar: "Lunas", step: 3, extra: "Selesai dan sudah diambil customer pada 1 Desember 2026" },
     "RV-060": { cust: "AGPSM", item: "Kaos 30s — 320 pcs (L 50, XL 100, XXL 100, XXXL 70)", status: "ON PROCESS", bayar: "DP", step: 2, extra: "DP Rp11.000.000 sudah masuk, target selesai 5 Desember 2026" }
   };
 
@@ -1852,7 +1852,7 @@
     }
     if (!o) {
       var wa = "https://wa.me/6282171711212?text=" + encodeURIComponent("Halo RV Store, saya mau cek status order dengan Kode Order " + raw + ".");
-      box.innerHTML = '<div class="sr-card"><p class="sr-empty">Kode <b>' + raw.replace(/</g, "&lt;") + '</b> belum ada di data halaman ini (data per 30 November 2026). Bisa jadi ordermu lebih baru — tanya langsung biar dicekkan:</p>' +
+      box.innerHTML = '<div class="sr-card"><p class="sr-empty">Kode <b>' + raw.replace(/</g, "&lt;") + '</b> belum ada di data halaman ini (data per 1 Desember 2026). Bisa jadi ordermu lebih baru — tanya langsung biar dicekkan:</p>' +
         '<div class="sr-wa"><a class="btn btn-wa btn-sm" href="' + wa + '" target="_blank" rel="noopener">Cek via WhatsApp</a></div></div>';
       return;
     }
